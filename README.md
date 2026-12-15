@@ -1,10 +1,10 @@
 <h1 align="center">Hovsep Arakelyan</h1>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;pause=2300&amp;color=16B59B&amp;center=true&amp;vCenter=true&amp;width=460&amp;height=38&amp;lines=Android+Engineer;Kotlin+%C2%B7+Compose+Multiplatform;Creator+of+NoteIt" width="460" alt="Android Engineer · Kotlin · Compose Multiplatform"></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;pause=2300&amp;color=16B59B&amp;center=true&amp;vCenter=true&amp;width=460&amp;height=38&amp;lines=Android+Engineer;Kotlin+%C2%B7+Compose+Multiplatform;Creator+of+NoteIt+and+Scrollo" width="460" alt="Android Engineer · Kotlin · Compose Multiplatform"></p>
 
-<p align="center"><a href="https://play.google.com/store/apps/details?id=com.chatnote">NoteIt on Google Play</a> &nbsp; · &nbsp; <a href="https://github.com/8codehub/?tab=repositories">All repositories</a> &nbsp; · &nbsp; <a href="https://github.com/8codehub/freeQR">QR Studio</a></p>
+<p align="center"><a href="https://play.google.com/store/apps/details?id=com.chatnote">NoteIt on Google Play</a> &nbsp; · &nbsp; <a href="https://play.google.com/store/apps/details?id=read.ing">Scrollo on Google Play</a> &nbsp; · &nbsp; <a href="https://github.com/8codehub/Chatnote-Opensource">Open source</a></p>
 
-<h2>📱 Featured app</h2>
+<h2>📱 Featured apps</h2>
 
 <p align="center"><a href="https://play.google.com/store/apps/details?id=com.chatnote"><img src="https://play-lh.googleusercontent.com/zRrGjQTgoP94fK-liqo3D05LD-vaPPfQxRURyQlfNtY65LKrRtFSeOFbbppdUoYbpbJ0XXpcsLyG4x0KmHBz=w240-h480" width="52" alt="NoteIt app icon"></a><br>
 <strong>NoteIt · Capture Your Ideas</strong><br>
@@ -17,14 +17,22 @@ Save a thought like a chat message. Add voice notes, photos and reminders, then 
   <img src="https://play-lh.googleusercontent.com/cE8hcV6037tc27TAJTvmI86CXHfZjXV9Zs5O9EziKhBheE2IcEjEOhmykGpPym42hJXJmxUO5uOBmPpWT2MZOQ=w1052-h592" width="22%" alt="NoteIt on Android, screen 4">
 </a></p>
 
+<p align="center"><a href="https://play.google.com/store/apps/details?id=read.ing"><img src="https://play-lh.googleusercontent.com/qJtYd6LanYcoqusx8KBCl4SaRaq2kZmanja29Jsxk__8REilrrDHP0sxlHxsQqVflXFBQj6EDpTDVee0OyiTYw=w240-h480" width="52" alt="Scrollo app icon"></a><br>
+<strong>Scrollo · Swipe eBook Reader</strong><br>
+Import a PDF, EPUB, Word document or text file. Swipe up to read one short section at a time.</p>
+
+<p align="center"><a href="https://play.google.com/store/apps/details?id=read.ing">
+  <img src="https://play-lh.googleusercontent.com/d7h1B3V9FgxVToY8Aw9HZsbwB7JkKBb9RcWV17mtAv1oxSRxSbKEjNHkWckIcDL_V_XAH4OhEVp41x1OEruJ=w1052-h592" width="22%" alt="Scrollo on Android, screen 1">
+  <img src="https://play-lh.googleusercontent.com/QICqgh77FmZArJYWC3K61Zotm_8AaImrxSzCiOdiRFDN72HObVPeHKu_kL3tC9AssIwUEYBb0MDYOLCudQ6s=w1052-h592" width="22%" alt="Scrollo on Android, screen 2">
+  <img src="https://play-lh.googleusercontent.com/UZF07_vdYzim0AWNMJx5MshH6fYtjyTw1uMODXgv6tcO2734xQ_4yVD_2ff4JtZoSZWK1_npBzXvPdiKWh9l9BY=w1052-h592" width="22%" alt="Scrollo on Android, screen 3">
+  <img src="https://play-lh.googleusercontent.com/0Mr2DtyZRT8AhBkO9oO8wBTrL2Bnzgo9-zLOjrvnJK02o4G-i_qwjFmrfqKoMOL1Jl7TOoB1yqbCmP0wDY-srg=w1052-h592" width="22%" alt="Scrollo on Android, screen 4">
+</a></p>
+
 <h2>📘 Open source</h2>
 
-<table>
-<tr>
-<td width="50%" valign="top"><strong><a href="https://github.com/8codehub/freeQR">QR Studio</a></strong><br><br>Design QR codes offline and export them as PNGs on Android and iOS.<br><br><code>Kotlin Multiplatform · Compose</code></td>
-<td width="50%" valign="top"><strong><a href="https://github.com/8codehub/countries">Countries</a></strong><br><br>Browse country details and search offline after the first sync.<br><br><code>Android · Room · Flow</code></td>
-</tr>
-</table>
+<strong><a href="https://github.com/8codehub/Chatnote-Opensource">Chatnote-Opensource</a></strong> · <code>Kotlin</code> · <code>Android</code>
+
+Explore how a chat-style notebook stores notes on your device, pins folders and lets you choose custom icons.
 
 <h2>🛠️ Languages and tools</h2>
 
