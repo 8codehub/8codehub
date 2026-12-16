@@ -1,8 +1,12 @@
+<p align="center"><a href="https://pub404.com/"><img src="assets/zero.png" width="112" height="112" alt="Zero, the pub404 mascot"></a></p>
+
+<p align="center"><code>// Surprise! You found me.</code></p>
+
 <h1 align="center">Hovsep Arakelyan</h1>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;pause=2300&amp;color=16B59B&amp;center=true&amp;vCenter=true&amp;width=460&amp;height=38&amp;lines=Android+Engineer;Kotlin+%C2%B7+Compose+Multiplatform;Creator+of+NoteIt+and+Scrollo" width="460" alt="Android Engineer · Kotlin · Compose Multiplatform"></p>
 
-<p align="center"><a href="https://play.google.com/store/apps/details?id=com.chatnote">NoteIt on Google Play</a> &nbsp; · &nbsp; <a href="https://play.google.com/store/apps/details?id=read.ing">Scrollo on Google Play</a> &nbsp; · &nbsp; <a href="https://github.com/8codehub/Chatnote-Opensource">Open source</a></p>
+<p align="center"><a href="https://pub404.com/">pub404.com</a> &nbsp; · &nbsp; <a href="https://play.google.com/store/apps/details?id=com.chatnote">NoteIt on Google Play</a> &nbsp; · &nbsp; <a href="https://play.google.com/store/apps/details?id=read.ing">Scrollo on Google Play</a> &nbsp; · &nbsp; <a href="https://github.com/pub404/Chatnote-Opensource">Open source</a></p>
 
 <h2>📱 Featured apps</h2>
 
@@ -30,7 +34,7 @@ Import a PDF, EPUB, Word document or text file. Swipe up to read one short secti
 
 <h2>📘 Open source</h2>
 
-<strong><a href="https://github.com/8codehub/Chatnote-Opensource">Chatnote-Opensource</a></strong> · <code>Kotlin</code> · <code>Android</code>
+<strong><a href="https://github.com/pub404/Chatnote-Opensource">Chatnote-Opensource</a></strong> · <code>Kotlin</code> · <code>Android</code>
 
 Explore how a chat-style notebook stores notes on your device, pins folders and lets you choose custom icons.
 
